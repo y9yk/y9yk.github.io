@@ -415,8 +415,8 @@
       "brief": {
         "problem": "A quality reading tells an engineer little about the surrounding network until they can place it on a map.",
         "role": "I modeled network-quality and location data and built the backend APIs that served them to the map.",
-        "challenge": "The map needed two different kinds of information for the same area: quality measurements and equipment locations.",
-        "approach": "I prepared datasets for both and exposed them through APIs so engineers could inspect an area in geographic context."
+        "challenge": "When engineers investigated a poor reading, they needed to see where it was recorded and which network equipment was nearby.",
+        "approach": "I organized quality readings and equipment locations by area and built the APIs that let engineers inspect both on the same map."
       },
       "resources": [],
       "collaborators": [
@@ -437,8 +437,8 @@
       "brief": {
         "problem": "Marketing teams needed customer profiles they could use in a campaign service. A model’s output was only useful there if the service could retrieve it.",
         "role": "I built customer features, modeled profiles and developed the API that delivered the results.",
-        "challenge": "The profiles were computed in a data-processing environment, while the campaign service needed to look them up during use.",
-        "approach": "I built a pipeline to generate the profiles and a serving API so Biz-RCS could use them in its campaign tools."
+        "challenge": "To analyze a campaign’s audience, marketers needed Biz-RCS to match the customers in that audience to their modeled profiles.",
+        "approach": "I built profiles from customer features and made them available through an API that Biz-RCS could query for campaign statistics and loyalty analysis."
       },
       "resources": [],
       "collaborators": [
