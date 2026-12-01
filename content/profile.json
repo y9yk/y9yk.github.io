@@ -60,7 +60,7 @@
       "role": "Data Scientist",
       "id": "hyundai",
       "bullets": [
-        "Vehicle sensor-data engineering and diagnostic trouble-code analysis."
+        "I built a pipeline for vehicle sensor readings, analyzed diagnostic trouble codes and developed a model to group free-text repair and maintenance records by topic."
       ]
     },
     {
@@ -70,7 +70,7 @@
       "role": "Software Engineer · Smart TV Lab",
       "id": "lg",
       "bullets": [
-        "Smart TV search services and electronic program guide data processing."
+        "I built the query analyzer and search API for Smart TVs, including webOS models. I also processed the electronic program guide data used for TV listings."
       ]
     },
     {
@@ -80,7 +80,7 @@
       "role": "Software Engineer · WAS Lab",
       "id": "tmax",
       "bullets": [
-        "Servlet/JSP engine development and class-loading work for JEUS."
+        "I worked on the Servlet and JSP engines in JEUS, the application server that runs Java web applications. My work included implementing servlet specification changes and improving how the server loaded Java classes."
       ]
     }
   ],
@@ -241,7 +241,7 @@
         "intelligence",
         "services"
       ],
-      "summary": "A conversational workspace for accessing business data and services through natural-language requests.",
+      "summary": "Marketing teams can ask for business data and services in natural language. I helped plan that experience and designed and built the backend that handles those requests.",
       "brief": {
         "problem": "Help marketing teams use business data and tools through a conversational interface.",
         "role": "Service planning, backend architecture, and backend development.",
@@ -271,7 +271,7 @@
         "intelligence",
         "services"
       ],
-      "summary": "A no-code AI workflow service for working with internal data and automating repetitive tasks.",
+      "summary": "Teams can build workflows around their own data and automate repeated tasks without writing code. I helped plan the workflows and designed and built the backend that runs them.",
       "brief": {
         "problem": "Make customer data and AI workflows accessible to teams without requiring them to write code.",
         "role": "Service planning, backend architecture, and backend development.",
@@ -299,7 +299,7 @@
         "intelligence",
         "services"
       ],
-      "summary": "A RAG chatbot service with an embeddable widget that lets teams add document-based Q&A to existing websites.",
+      "summary": "A team can add a widget to its existing website so visitors can ask questions about its documents. I worked on the AI and backend behind those answers.",
       "brief": {
         "problem": "Make document-based answers available inside the services people already use.",
         "role": "AI and backend engineering for SmartBee.",
@@ -331,7 +331,7 @@
         "intelligence",
         "services"
       ],
-      "summary": "Backend engineering for SK Telecom’s AI-based customer conversation search service.",
+      "summary": "Teams can search customer conversations by topic to investigate business questions. I built backend services for that search.",
       "brief": {
         "problem": "Find useful signals in unstructured customer conversations.",
         "role": "Backend engineering for the customer conversation search service.",
@@ -364,12 +364,12 @@
         "services",
         "operations"
       ],
-      "summary": "Backend development for REVIEWRO, a review-based fashion commerce app. The service closed in February 2023.",
+      "summary": "REVIEWRO was a fashion shopping app where people could discover an item through someone’s review and order it in the same app. The service closed in February 2023.",
       "brief": {
-        "problem": "Help shoppers discover fashion products through reviews.",
-        "role": "Backend development and operation for the REVIEWRO app.",
-        "challenge": "Support review-based discovery alongside commerce workflows.",
-        "approach": "Built the backend connecting product and review data with the app’s commerce features."
+        "problem": "A review can introduce a shopper to an item they weren’t searching for. The app needed to connect that review to the product the shopper could actually buy.",
+        "role": "I built and operated the APIs for accounts, products, reviews, orders and payments.",
+        "challenge": "The catalog and the order system stored product data in different databases. Both needed to refer to the same product when a shopper placed an order.",
+        "approach": "I worked on both sides of the purchase flow. The backend linked reviews to catalog items and synchronized data changes between the catalog and commerce databases."
       },
       "resources": [],
       "collaborators": [
@@ -388,12 +388,12 @@
         "services",
         "operations"
       ],
-      "summary": "Review topic classification for e-commerce at 빌리뷰.",
+      "summary": "Shoppers could open a topic such as fit or color on a product page and read just the parts of reviews that discussed it.",
       "brief": {
-        "problem": "Help shoppers find relevant information in reviews that cover several topics.",
-        "role": "Led review-data pipelines, service APIs, and administration tools as co-founder and CTO.",
-        "challenge": "Handle informal review language and multiple topics within a single review.",
-        "approach": "Combined review collection and preprocessing with topic analysis and a storefront review widget."
+        "problem": "A shopper looking for sizing advice might have to read hundreds of reviews. Even one review could discuss the fit, color and stitching of the same skirt.",
+        "role": "As co-founder and CTO, I built and operated the pipelines that collected and prepared merchants’ reviews and the API that served the analysis to their storefronts.",
+        "challenge": "Some merchants had years of reviews available through a platform API. Others needed a way to send us their own files. The same storefront widget had to work with both.",
+        "approach": "I supported API imports and file uploads. The pipeline split reviews into sentences so shoppers could read just the passages on their topic. We served about 300 Cafe24 stores and two larger retailers."
       },
       "resources": [],
       "collaborators": [
@@ -411,12 +411,12 @@
         "intelligence",
         "services"
       ],
-      "summary": "Backend development for AIAS, a map-based telecom network quality service.",
+      "summary": "Network teams could look up an area on a map and see both its service-quality indicators and the locations of network equipment.",
       "brief": {
-        "problem": "Help network teams examine service quality in its location context.",
-        "role": "Data science and backend development for AIAS.",
-        "challenge": "Make network-quality and location data usable in a map-based service.",
-        "approach": "Built analytics data marts and backend APIs for exploring network quality."
+        "problem": "A quality reading tells an engineer little about the surrounding network until they can place it on a map.",
+        "role": "I modeled network-quality and location data and built the backend APIs that served them to the map.",
+        "challenge": "The map needed two different kinds of information for the same area: quality measurements and equipment locations.",
+        "approach": "I prepared datasets for both and exposed them through APIs so engineers could inspect an area in geographic context."
       },
       "resources": [],
       "collaborators": [
@@ -433,12 +433,12 @@
         "intelligence",
         "services"
       ],
-      "summary": "Data modeling and backend development for personalized targeting at SK Telecom.",
+      "summary": "I helped bring customer profiles into SK Telecom’s Biz-RCS business messaging service for campaign statistics and loyalty analysis.",
       "brief": {
-        "problem": "Turn customer data into usable inputs for personalized marketing.",
-        "role": "Feature engineering, data modeling, and targeting backend development.",
-        "challenge": "Connect analytical customer profiles with operational marketing services.",
-        "approach": "Developed customer feature matrices and a targeting backend used for Biz-RCS."
+        "problem": "Marketing teams needed customer profiles they could use in a campaign service. A model’s output was only useful there if the service could retrieve it.",
+        "role": "I built customer features, modeled profiles and developed the API that delivered the results.",
+        "challenge": "The profiles were computed in a data-processing environment, while the campaign service needed to look them up during use.",
+        "approach": "I built a pipeline to generate the profiles and a serving API so Biz-RCS could use them in its campaign tools."
       },
       "resources": [],
       "collaborators": [
