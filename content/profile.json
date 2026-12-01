@@ -368,8 +368,8 @@
       "brief": {
         "problem": "A review can introduce a shopper to an item they weren’t searching for. The app needed to connect that review to the product the shopper could actually buy.",
         "role": "I built and operated the APIs for accounts, products, reviews, orders and payments.",
-        "challenge": "The catalog and the order system stored product data in different databases. Both needed to refer to the same product when a shopper placed an order.",
-        "approach": "I worked on both sides of the purchase flow. The backend linked reviews to catalog items and synchronized data changes between the catalog and commerce databases."
+        "challenge": "Someone browsing reviews might spot an item they liked without knowing its name. They needed a way to find that exact item without having to search the catalog themselves.",
+        "approach": "I linked reviews to their catalog items in the backend so shoppers could go from a review to the product page and order the item in the app."
       },
       "resources": [],
       "collaborators": [
@@ -392,8 +392,8 @@
       "brief": {
         "problem": "A shopper looking for sizing advice might have to read hundreds of reviews. Even one review could discuss the fit, color and stitching of the same skirt.",
         "role": "As co-founder and CTO, I built and operated the pipelines that collected and prepared merchants’ reviews and the API that served the analysis to their storefronts.",
-        "challenge": "Some merchants had years of reviews available through a platform API. Others needed a way to send us their own files. The same storefront widget had to work with both.",
-        "approach": "I supported API imports and file uploads. The pipeline split reviews into sentences so shoppers could read just the passages on their topic. We served about 300 Cafe24 stores and two larger retailers."
+        "challenge": "Even if a review mentioned sizing, a shopper still had to skim past comments about color or stitching to find the sizing advice. We needed to identify where each topic came up within the review.",
+        "approach": "We grouped review passages by topic. Shoppers could select a topic on the product page and read the relevant comments across reviews."
       },
       "resources": [],
       "collaborators": [
